@@ -1,0 +1,344 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+background-color:#606c38;
+}
+nav { 
+  margin-top: 5px;
+
+  font-family: 'Roboto', sans-serif;
+  font-size: 20px;
+  width: 80%;
+  display: flex;
+  justify-content: space-between;
+  justify-self: center;
+  align-items: center;
+  
+  border-radius: 10px;
+  padding: 20px;
+}
+
+#index {
+  flex: 2;
+}
+h1{
+  color: #7a7656;
+  font-family: 'Roboto', sans-serif;
+  text-transform: uppercase;
+  font-size: 24pt;
+  font-weight: bold;
+}
+
+#ak_logo img {
+  width: 100px;
+  height: auto;
+  border-radius: 10%;
+  transition: 0.3s;
+}
+
+#ak_logo:hover img {
+  box-shadow: #fffbe1 0px 0px 4px 4px;
+}
+
+.nav-links {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  list-style: none;  
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li {
+  color: #606c38;
+  padding: 20px;
+  text-transform: uppercase;
+  font-size: 12pt;
+  
+}
+.nav-links li:hover {
+  color: #fffbe1;
+  text-shadow: 2px 2px 4px #7a7656;
+  padding: 20px;
+  text-transform: uppercase;
+  font-size: 12pt;
+  font-weight: bold;
+}
+
+.nav-links li a:hover {
+  font-size: 1.1em;
+  color: gold;
+}
+
+a {
+  color:#606c38;
+  padding: 20px;
+  text-transform: uppercase;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+/* Icône menu mobile */
+.nav_icon {
+  display: none;
+  cursor: pointer;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.nav_icon div {
+  width: 25px;
+  height: 3px;
+  background-color: #606c38;
+  transition: 0.3s;
+}
+
+.worktitle{
+  display: flex;           
+  align-items: flex-start; 
+  justify-items: center;
+}
+/* General reset and box sizing */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+
+.hero{
+margin-top: 5px;
+font-family: 'Roboto', sans-serif;
+font-size: 20px;
+width: 80%;
+justify-self: center;
+border-radius: 10px;
+color: black;
+padding: 20px;
+}
+.about{
+  display: block;
+margin-top: 5px;
+font-family: 'Roboto', sans-serif;
+font-size: 20px;
+width: 80%;
+justify-self: center;
+border-radius: 10px;  
+color: black;
+padding: 20px;
+
+display: flex;                  
+justify-content: space-between; 
+align-items: flex-start;        
+gap: 20px;                      
+
+}
+.about .text {
+flex: 0.6;                        
+
+}
+
+.about .media {
+  display: flex;
+  flex-direction: column;         
+  align-items: center;          
+  gap: 10px;
+}
+
+.about img {
+  max-width: 100%;
+  border-radius: 20px;
+}
+.work {
+  display: block;                     
+  margin-top: 5px;
+  font-family: 'Roboto', sans-serif;
+  font-size: 20px;
+  width: 80%;
+  margin-left: auto;                 
+  margin-right: auto;                
+  border-radius: 10px;
+  color: black;
+  padding: 20px;
+}
+
+.work .text {
+  flex: 0 1 60%;                     
+}
+
+.containerboxes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 10px; /* seulement 10px entre les boîtes */
+  margin-top: 20px;
+}
+
+
+.box {
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s;
+  display: flex;
+  flex-direction: column;
+}
+
+.box:hover {
+  transform: scale(1.03);
+}
+
+
+
+.box:hover {
+  transform: scale(1.03);
+}
+
+.box img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.box h2 {
+  font-size: 1.2rem;
+  margin: 15px;
+}
+
+.box p {
+  font-size: 1rem;
+  color: #555;
+  margin: 0 15px 15px;
+}
+
+/***************************************************************************************************************/
+
+.Resume{
+display:block;
+margin-top: 5px;
+font-family: 'Roboto', sans-serif;
+font-size: 20px;
+width: 80%;
+justify-self: center;
+border-radius: 10px; 
+color: black; 
+padding: 20px;
+}
+
+.Resume .text {
+  flex: 0 1 60%;  
+  margin-bottom: 20px;                   
+}
+
+.Resume table {
+  padding: 20px;
+  background-color:white;
+  display: flex;
+  flex-direction: column;            
+  align-content: space-evenly;    
+  justify-content: space-between;         
+  gap: 30px;
+
+  
+}
+
+.Resume table {
+  width: 500px;                      
+  max-width: 100%;
+  border-radius: 5px;
+}
+
+.contact {
+  margin-top: 5px;
+  font-family: 'Roboto', sans-serif;
+  font-size: 20px;
+  width: 80%;
+  margin-left: auto;       
+  margin-right: auto;
+  border-radius: 10px; 
+  color: black; 
+  padding: 20px;
+}
+
+
+.contact .form-group {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+  gap: 10px;
+}
+
+
+.contact label {
+  width: 120px;
+  font-weight: bold;
+}
+
+
+.contact input,
+.contact textarea {
+  flex: 1;                 
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+
+.contact button {
+  background-color: black;
+  color: gold;
+  border: none;
+  padding: 10px 20px;
+  font-size: 18px;
+  border-radius: 5px;
+  cursor: pointer;
+
+}
+
+.contact button:hover {
+  background-color: gold;
+  color: black;
+}
+
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  .nav-links {
+    display: none;
+    position: absolute;
+    justify-self: center;
+    top: 120px;
+    background-color: #606c38;
+    flex-direction: column;
+    width: 80%;
+    text-align: center;
+    gap: 10px;
+    padding: 10px 0;
+    border-radius: 10px;
+    font-size: 15px;
+    
+  }
+  a{
+    color: white;
+  }
+  .nav-links li a:hover {
+  font-size: 1.2em;
+  color: gold;
+  font-style: underline;
+}
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav_icon {
+    display: flex;
+    padding: 10px;
+  }
+}
